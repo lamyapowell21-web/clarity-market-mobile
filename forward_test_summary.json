@@ -4,7 +4,7 @@
   "calibration_method": "v13_market_structure_multihorizon",
   "calibration_generated_at": "2026-12-09T20:41:24.609359-05:00",
   "horizon_minutes": 15,
-  "updated_at_et": "2026-12-10T00:12:07.132549-05:00",
+  "updated_at_et": "2026-12-10T00:27:46.544773-05:00",
   "events_total": 43,
   "settled_events": 41,
   "pending_events": 0,
